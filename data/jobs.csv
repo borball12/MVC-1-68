@@ -1,0 +1,12 @@
+job_id,job_title,description,company_id,deadline,status
+10000001,Software Developer,Develop web applications using Python/Django,10000001,2025-12-31,open
+10000002,Frontend Developer,Create responsive web interfaces,10000001,2025-12-25,open
+10000003,Backend Developer,Build server-side applications,10000001,2025-11-30,open
+20000001,Data Scientist,Analyze data and build ML models,20000002,2025-12-15,open
+20000002,Data Analyst,Create reports and dashboards,20000002,2025-12-20,open
+20000003,ML Engineer,Deploy machine learning models,20000002,2025-11-25,open
+30000001,Cloud Architect,Design cloud infrastructure,30000003,2025-12-10,open
+30000002,DevOps Engineer,Manage CI/CD pipelines,30000003,2025-12-05,open
+30000003,System Administrator,Maintain server systems,30000003,2025-11-28,open
+30000004,Network Engineer,Configure network infrastructure,30000003,2025-12-01,open
+40000001,Project Manager,Lead software development projects,10000001,2025-12-31,open

@@ -1,0 +1,13 @@
+candidate_id,first_name,last_name,email,role
+90000001,Admin,System,admin@jobfair.com,admin
+10000001,สมชาย,ใจดี,somchai@email.com,candidate
+10000002,สมหญิง,ใจงาม,somying@email.com,candidate
+10000003,กิตติ,เรืองโรจน์,kitti@email.com,candidate
+10000004,อนันต์,สุขใส,anan@email.com,candidate
+10000005,พิมพ์,งามสง่า,pim@email.com,candidate
+10000006,วิทย์,ปัญญาดี,wit@email.com,candidate
+10000007,นิดา,เฉลียวฉลาด,nida@email.com,candidate
+10000008,ธนา,มั่งมี,thana@email.com,candidate
+10000009,ศิริ,โชคดี,siri@email.com,candidate
+10000010,ประสิทธิ์,เก่งกาจ,prasit@email.com,candidate
+10000011,มาลี,สวยงาม,malee@email.com,candidate
